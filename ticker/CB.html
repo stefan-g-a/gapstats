@@ -1,0 +1,74 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CB gap statistics — how gap-ups and gap-downs actually behave</title>
+<meta name="description" content="Two-year record of how CB (Chubb Limited) behaves on gap opens: how often gap-ups hold, how often they fill, and the average open-to-close move.">
+<link rel="canonical" href="https://stefan-g-a.github.io/gapstats/ticker/CB.html">
+<style>
+:root{--ink:#0f172a;--muted:#64748b;--line:#e6eaf0;--accent:#0ea5e9;--up:#15803d;--down:#b91c1c}
+*{box-sizing:border-box}
+body{margin:0;background:#f7f9fc;color:var(--ink);font:16px/1.6 -apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+header{background:var(--ink);color:#fff;padding:34px 0 30px}
+header .brand{font-size:11px;letter-spacing:2.4px;text-transform:uppercase;color:#38bdf8;font-weight:700}
+header h1{margin:10px 0 6px;font-size:30px;letter-spacing:-.4px}
+header p{margin:0;color:#94a3b8;font-size:14px}
+main{padding:34px 0 60px}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:24px 26px;margin-bottom:22px}
+h2{font-size:13px;letter-spacing:1.4px;text-transform:uppercase;color:var(--muted);margin:0 0 14px;font-weight:700}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th{text-align:right;font-size:11px;letter-spacing:.8px;text-transform:uppercase;color:var(--muted);padding:8px 8px;border-bottom:1px solid var(--line)}
+th:first-child,td:first-child{text-align:left}
+td{padding:10px 8px;border-bottom:1px solid #f1f4f8;font-variant-numeric:tabular-nums}
+tr:last-child td{border-bottom:0}
+.sym{font-weight:700}
+.muted{color:var(--muted);font-size:12px}
+.up{color:var(--up);font-weight:600}
+.down{color:var(--down);font-weight:600}
+.stat{display:inline-block;background:#f1f5f9;border-radius:8px;padding:6px 10px;margin:0 8px 8px 0;font-size:13px}
+.cta{display:block;background:linear-gradient(180deg,#0f172a,#1e293b);color:#fff;border-radius:14px;padding:26px 28px;margin:26px 0}
+.cta h3{margin:0 0 8px;font-size:20px}
+.cta p{margin:0 0 16px;color:#cbd5e1;font-size:14px}
+.btn{display:inline-block;background:#0ea5e9;color:#fff;padding:11px 18px;border-radius:9px;font-weight:600;font-size:14px}
+footer{border-top:1px solid var(--line);padding:24px 0 50px;color:var(--muted);font-size:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+.statbox{border:1px solid var(--line);border-radius:12px;padding:16px}
+.statbox .v{font-size:26px;font-weight:700;letter-spacing:-.5px}
+.statbox .l{font-size:12px;color:var(--muted);margin-top:2px}
+</style></head><body>
+<header><div class="wrap"><div class="brand">GapStats</div>
+<h1>CB — gap behaviour</h1>
+<p>Chubb Limited · Financials · last close $381.02 · 500 sessions of data</p>
+</div></header>
+<main class="wrap">
+<div class="card">
+<h2>Gap statistics, trailing two years</h2>
+<table><thead><tr><th>Setup</th><th>Occurrences</th><th>Held (close &gt; open)</th><th>Filled (touched prior close)</th><th>Avg open→close</th></tr></thead>
+<tbody><tr><td class='up'>Gap up ≥ 2%</td><td>3</td><td>67%</td><td>33%</td><td>+0.09%</td></tr><tr><td class='down'>Gap down ≥ 2%</td><td>492</td><td>52%</td><td>84%</td><td>+0.04%</td></tr><tr><td class='down'>Gap down ≥ 5%</td><td>499</td><td>52%</td><td>84%</td><td>+0.05%</td></tr></tbody></table>
+<p class="muted" style="margin-top:14px">"Held" means the stock closed above its open after gapping up (below its open after
+gapping down). "Filled" means price traded back through the previous close at some point during the session.
+Average open→close is the return from the opening print to the closing print on those days.</p>
+</div>
+<div class="grid">
+<div class="statbox"><div class="v">67%</div><div class="l">of ≥2% gap-ups held to the close</div></div>
+<div class="statbox"><div class="v">33%</div><div class="l">of ≥2% gap-ups traded back through prior close</div></div>
+<div class="statbox"><div class="v">52%</div><div class="l">of ≥2% gap-downs stayed weak</div></div>
+<div class="statbox"><div class="v">-2.6%</div><div class="l">largest single gap in the last year</div></div>
+</div>
+<div class="card"><h2>Read this before you trade a gap</h2>
+<p>Gap behaviour is one of the few genuinely repeatable edges in short-term trading, because it is a
+statement about liquidity and overnight order flow, not about the company. A name whose 2% gap-ups hold
+70% of the time is telling you something structurally different from one that holds 40% — and the difference
+is measurable, per ticker, without an opinion about the business.</p>
+<p>What this page does not tell you: whether a gap is caused by news (which tends to hold) or by a thin
+overnight move in sympathy with something else (which tends to fill). Use the stats as a base rate, then
+check the catalyst.</p></div>
+<div class="cta"><h3>Get the gap list before the open</h3>
+<p>Every weekday at 7:30am ET we publish the names gapping hardest, with their historical hold and fill rates
+on the same page. Free.</p><a class="btn" href="https://stefan-g-a.github.io/gapstats/#list">See today's list</a></div>
+<div class="card"><h2>Related names</h2><a href='AJG.html' style='display:inline-block;margin:0 8px 8px 0;padding:6px 10px;border:1px solid var(--line);border-radius:8px;font-size:13px'>AJG</a><a href='ICE.html' style='display:inline-block;margin:0 8px 8px 0;padding:6px 10px;border:1px solid var(--line);border-radius:8px;font-size:13px'>ICE</a><a href='AON.html' style='display:inline-block;margin:0 8px 8px 0;padding:6px 10px;border:1px solid var(--line);border-radius:8px;font-size:13px'>AON</a><a href='BRO.html' style='display:inline-block;margin:0 8px 8px 0;padding:6px 10px;border:1px solid var(--line);border-radius:8px;font-size:13px'>BRO</a><a href='TFC.html' style='display:inline-block;margin:0 8px 8px 0;padding:6px 10px;border:1px solid var(--line);border-radius:8px;font-size:13px'>TFC</a><a href='CBOE.html' style='display:inline-block;margin:0 8px 8px 0;padding:6px 10px;border:1px solid var(--line);border-radius:8px;font-size:13px'>CBOE</a><a href='SPGI.html' style='display:inline-block;margin:0 8px 8px 0;padding:6px 10px;border:1px solid var(--line);border-radius:8px;font-size:13px'>SPGI</a><a href='MET.html' style='display:inline-block;margin:0 8px 8px 0;padding:6px 10px;border:1px solid var(--line);border-radius:8px;font-size:13px'>MET</a></div>
+</main>
+<footer><div class="wrap">GapStats · computed from public daily OHLC data · 29 Nov 2026 ·
+Informational only, not investment advice. Past gap behaviour does not guarantee future results.</div></footer>
+</body></html>
