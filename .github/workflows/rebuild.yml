@@ -1,0 +1,29 @@
+name: rebuild gapstats
+
+on:
+  schedule:
+    - cron: "15 11 * * 1"   # Mondays 11:15 UTC, before the US open
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Regenerate every page from fresh daily bars
+        env:
+          GAPSTATS_OUT: ${{ github.workspace }}
+        run: python .github/scripts/build_site.py
+      - name: Commit
+        run: |
+          git config user.name "gapstats-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A
+          git commit -m "Weekly data refresh" || echo "no changes"
+          git push
