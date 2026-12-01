@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://stefan-g-a.github.io/gapstats/sitemap.xml
