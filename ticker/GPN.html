@@ -3,7 +3,6 @@
 <title>GPN gap statistics — how gap-ups and gap-downs actually behave</title>
 <meta name="description" content="Two-year record of how GPN (Global Payments) behaves on gap opens: how often gap-ups hold, how often they fill, and the average open-to-close move.">
 <link rel="canonical" href="https://stefan-g-a.github.io/gapstats/ticker/GPN.html">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"GPN gap statistics (2 years, daily OHLC)","description":"Per-session gap behaviour for GPN: how often 2% and 5% gap-ups held or filled, and the open-to-close move on those days, computed from public daily bars.","url":"https://stefan-g-a.github.io/gapstats/ticker/GPN.html","creator":{"@type":"Organization","name":"GapStats"},"isAccessibleForFree":true,"temporalCoverage":"2024-11-30/2026-11-30","variableMeasured":["gap percentage","hold rate","fill rate","open-to-close return"],"license":"https://creativecommons.org/licenses/by/4.0/"}</script>
 <style>
 :root{--ink:#0f172a;--muted:#64748b;--line:#e6eaf0;--accent:#0ea5e9;--up:#15803d;--down:#b91c1c}
 *{box-sizing:border-box}
@@ -40,24 +39,23 @@ footer{border-top:1px solid var(--line);padding:24px 0 50px;color:var(--muted);f
 </style></head><body>
 <header><div class="wrap"><div class="brand">GapStats</div>
 <h1>GPN — gap behaviour</h1>
-<p>Global Payments · Financials · last close $94.88 · 500 sessions of data</p>
+<p>Global Payments · Financials · last close $94.57 · 501 sessions of data</p>
 </div></header>
 <main class="wrap">
 <div class="card">
 <h2>Gap statistics, trailing two years</h2>
 <table><thead><tr><th>Setup</th><th>Occurrences</th><th>Held (close &gt; open)</th><th>Filled (touched prior close)</th><th>Avg open→close</th></tr></thead>
-<tbody><tr><td class='up'>Gap up ≥ 2%</td><td>20</td><td>40%</td><td>30%</td><td>-0.74%</td></tr><tr><td class='up'>Gap up ≥ 5%</td><td>4</td><td>50%</td><td>0%</td><td>-0.31%</td></tr><tr><td class='down'>Gap down ≥ 2%</td><td>14</td><td>43%</td><td>100%</td><td>-1.52%</td></tr></tbody></table>
+<tbody><tr><td class='up'>Gap up ≥ 2%</td><td>21</td><td>38%</td><td>29%</td><td>-0.73%</td></tr><tr><td class='up'>Gap up ≥ 5%</td><td>4</td><td>50%</td><td>0%</td><td>-0.31%</td></tr><tr><td class='down'>Gap down ≥ 2%</td><td>15</td><td>47%</td><td>100%</td><td>-1.23%</td></tr></tbody></table>
 <p class="muted" style="margin-top:14px">"Held" means the stock closed above its open after gapping up (below its open after
 gapping down). "Filled" means price traded back through the previous close at some point during the session.
 Average open→close is the return from the opening print to the closing print on those days.</p>
 </div>
 <div class="grid">
-<div class="statbox"><div class="v">40%</div><div class="l">of ≥2% gap-ups held to the close</div></div>
-<div class="statbox"><div class="v">30%</div><div class="l">of ≥2% gap-ups traded back through prior close</div></div>
-<div class="statbox"><div class="v">43%</div><div class="l">of ≥2% gap-downs stayed weak</div></div>
+<div class="statbox"><div class="v">38%</div><div class="l">of ≥2% gap-ups held to the close</div></div>
+<div class="statbox"><div class="v">29%</div><div class="l">of ≥2% gap-ups traded back through prior close</div></div>
+<div class="statbox"><div class="v">47%</div><div class="l">of ≥2% gap-downs stayed weak</div></div>
 <div class="statbox"><div class="v">+14.0%</div><div class="l">largest single gap in the last year</div></div>
 </div>
-<div class='card'><h2>Last ten gaps of 2% or more</h2><table><thead><tr><th>Date</th><th>Gap</th><th>Held to close</th><th>Touched prior close</th><th>Open &rarr; close</th></tr></thead><tbody><tr><td>08 Sep 2026</td><td class='down'>-2.1%</td><td>held</td><td>filled</td><td>-1.35%</td></tr><tr><td>20 Jul 2026</td><td class='up'>+4.0%</td><td>held</td><td>not filled</td><td>+1.82%</td></tr><tr><td>15 Jul 2026</td><td class='up'>+2.8%</td><td>held</td><td>not filled</td><td>+0.24%</td></tr><tr><td>15 Jun 2026</td><td class='up'>+2.2%</td><td>reversed</td><td>filled</td><td>-2.46%</td></tr><tr><td>04 Jun 2026</td><td class='up'>+2.1%</td><td>reversed</td><td>filled</td><td>-2.08%</td></tr><tr><td>06 May 2026</td><td class='up'>+4.1%</td><td>reversed</td><td>filled</td><td>-3.69%</td></tr><tr><td>08 Apr 2026</td><td class='up'>+5.3%</td><td>reversed</td><td>not filled</td><td>-1.41%</td></tr><tr><td>02 Apr 2026</td><td class='down'>-2.4%</td><td>reversed</td><td>filled</td><td>+0.45%</td></tr><tr><td>23 Mar 2026</td><td class='up'>+2.1%</td><td>held</td><td>not filled</td><td>+1.62%</td></tr><tr><td>17 Mar 2026</td><td class='up'>+2.1%</td><td>held</td><td>not filled</td><td>+4.25%</td></tr></tbody></table><p class='muted' style='margin-top:14px'>Every gap of 2% or more in the trailing year, newest first, with what actually happened on the day. This is the raw evidence behind the percentages above &mdash; scan the column on the right for patterns rather than trusting a single summary number.</p></div>
 <div class="card"><h2>Read this before you trade a gap</h2>
 <p>Gap behaviour is one of the few genuinely repeatable edges in short-term trading, because it is a
 statement about liquidity and overnight order flow, not about the company. A name whose 2% gap-ups hold
@@ -66,12 +64,11 @@ is measurable, per ticker, without an opinion about the business.</p>
 <p>What this page does not tell you: whether a gap is caused by news (which tends to hold) or by a thin
 overnight move in sympathy with something else (which tends to fill). Use the stats as a base rate, then
 check the catalyst.</p></div>
-<div class="cta"><h3>Which names respect their gaps?</h3>
-<p>The leaderboard ranks every covered ticker by how reliably its 2% gap-ups hold to the close, with the
-fill rate and the average open-to-close move alongside it. Free, rebuilt weekly from the same data.</p>
-<a class="btn" href="https://stefan-g-a.github.io/gapstats/#list">See the leaderboard</a></div>
-<div class="card"><h2>Related names</h2><a href='AJG.html' style='display:inline-block;margin:0 8px 8px 0;padding:6px 10px;border:1px solid var(--line);border-radius:8px;font-size:13px'>AJG</a><a href='ICE.html' style='display:inline-block;margin:0 8px 8px 0;padding:6px 10px;border:1px solid var(--line);border-radius:8px;font-size:13px'>ICE</a><a href='AON.html' style='display:inline-block;margin:0 8px 8px 0;padding:6px 10px;border:1px solid var(--line);border-radius:8px;font-size:13px'>AON</a><a href='BRO.html' style='display:inline-block;margin:0 8px 8px 0;padding:6px 10px;border:1px solid var(--line);border-radius:8px;font-size:13px'>BRO</a><a href='CB.html' style='display:inline-block;margin:0 8px 8px 0;padding:6px 10px;border:1px solid var(--line);border-radius:8px;font-size:13px'>CB</a><a href='TFC.html' style='display:inline-block;margin:0 8px 8px 0;padding:6px 10px;border:1px solid var(--line);border-radius:8px;font-size:13px'>TFC</a><a href='CBOE.html' style='display:inline-block;margin:0 8px 8px 0;padding:6px 10px;border:1px solid var(--line);border-radius:8px;font-size:13px'>CBOE</a><a href='SPGI.html' style='display:inline-block;margin:0 8px 8px 0;padding:6px 10px;border:1px solid var(--line);border-radius:8px;font-size:13px'>SPGI</a></div>
+<div class="cta"><h3>Get the gap list before the open</h3>
+<p>Every weekday at 7:30am ET we publish the names gapping hardest, with their historical hold and fill rates
+on the same page. Free.</p><a class="btn" href="https://stefan-g-a.github.io/gapstats/#list">See today's list</a></div>
+<div class="card"><h2>Related names</h2><a href='ICE.html' style='display:inline-block;margin:0 8px 8px 0;padding:6px 10px;border:1px solid var(--line);border-radius:8px;font-size:13px'>ICE</a><a href='AJG.html' style='display:inline-block;margin:0 8px 8px 0;padding:6px 10px;border:1px solid var(--line);border-radius:8px;font-size:13px'>AJG</a><a href='AON.html' style='display:inline-block;margin:0 8px 8px 0;padding:6px 10px;border:1px solid var(--line);border-radius:8px;font-size:13px'>AON</a><a href='CB.html' style='display:inline-block;margin:0 8px 8px 0;padding:6px 10px;border:1px solid var(--line);border-radius:8px;font-size:13px'>CB</a><a href='TFC.html' style='display:inline-block;margin:0 8px 8px 0;padding:6px 10px;border:1px solid var(--line);border-radius:8px;font-size:13px'>TFC</a><a href='BRO.html' style='display:inline-block;margin:0 8px 8px 0;padding:6px 10px;border:1px solid var(--line);border-radius:8px;font-size:13px'>BRO</a><a href='CBOE.html' style='display:inline-block;margin:0 8px 8px 0;padding:6px 10px;border:1px solid var(--line);border-radius:8px;font-size:13px'>CBOE</a><a href='SPGI.html' style='display:inline-block;margin:0 8px 8px 0;padding:6px 10px;border:1px solid var(--line);border-radius:8px;font-size:13px'>SPGI</a></div>
 </main>
-<footer><div class="wrap">GapStats · computed from public daily OHLC data · 30 Nov 2026 ·
+<footer><div class="wrap">GapStats · computed from public daily OHLC data · 07 Dec 2026 ·
 Informational only, not investment advice. Past gap behaviour does not guarantee future results.</div></footer>
 </body></html>
